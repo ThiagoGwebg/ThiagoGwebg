@@ -1,12 +1,12 @@
-
 # Hello, I'm Thiago !
 
 ## 📖 Education
 * Technical Degree in Informatics for Internet – ETEC (In progress)
-* Learning Lua at the Udemy
-  
-  ---
-  
+* High School with Technical Degree in Administration – Coronel Venâncio School (In progress)
+* Learning Lua at Udemy
+
+---
+
 ## 🧠 My Skillset:
 <br>
 <div align="left">
